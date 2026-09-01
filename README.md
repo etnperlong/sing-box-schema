@@ -10,6 +10,9 @@
 
 </div>
 
+> [!IMPORTANT]
+> This project is archived. Starting with the official [sing-box 1.14.0 release](https://github.com/SagerNet/sing-box/releases/tag/v1.14.0), sing-box natively provides configuration JSON Schema support, including editor completion and validation. Use the [upstream JSON Schema documentation](https://sing-box.sagernet.org/configuration/schema/) and the `sing-box schema` command instead.
+
 ## Adapted Version
 
 Sing-box v1.13.x

@@ -10,6 +10,9 @@
 
 </div>
 
+> [!IMPORTANT]
+> 本项目已归档。自官方 [sing-box 1.14.0 正式版](https://github.com/SagerNet/sing-box/releases/tag/v1.14.0)起，sing-box 已原生提供配置 JSON Schema 支持，包括编辑器补全和验证。请改用[上游 JSON Schema 文档](https://sing-box.sagernet.org/configuration/schema/)和 `sing-box schema` 命令。
+
 ## 适配版本
 
 Sing-box v1.13.x
